@@ -1,0 +1,20 @@
+# OS generated files
+.DS_Store
+Thumbs.db
+desktop.ini
+
+# Editor / IDE
+.vscode/
+.idea/
+*.swp
+*.swo
+
+# Local environment & API keys
+.env
+.env.local
+*.key
+
+# Python / temp
+__pycache__/
+*.pyc
+*.tmp
